@@ -1,0 +1,29 @@
+{
+  "name": "pdf-bank-statement-qbo-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to preflight PDF bank statements before QuickBooks (.QBO) conversion: checks digital text layer vs scanned raster OCR need, encryption locks, page count, font resources, and metadata hygiene.",
+  "type": "module",
+  "bin": {
+    "pdf-bank-statement-qbo-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "bank-statement",
+    "qbo",
+    "quickbooks",
+    "accounting",
+    "bookkeeping",
+    "ocr",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields (https://www.pdffields.com)",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/pdf-to-qbo",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
